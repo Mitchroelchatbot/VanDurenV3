@@ -5,7 +5,7 @@
 > de projectmap staat. Wijk hier niet van af zonder dat de wijziging eerst in dit
 > bestand is vastgelegd.
 >
-> Laatst bijgewerkt: 26 november 2026 (v18 — nieuwe baanprijzen, winter vervalt, groepsles via formulier, trainersblok)
+> Laatst bijgewerkt: 9 december 2026 (v19 — makersvermelding Mr Hostly in de footer)
 > Opdrachtgever: Mitch Bastiaans (Mr Hostly) · Klant: Martin & Bennet van Duren
 
 ---
@@ -893,6 +893,12 @@ Zie de conditie in §7.7.
 - Geen analytics-cookies zonder toestemming. Advies: gebruik een cookieloze tool
   (Plausible of Vercel Analytics) — dan is een cookiebanner niet nodig.
 - Geen Google Fonts vanaf Google's servers (zie §5.3).
+
+**Makersvermelding (9 december 2026, Mitch):** op de onderste footerregel staat na de
+copyrightregel "Website door Mr Hostly", gescheiden door een punt, op smalle schermen op een
+eigen regel. Alleen de merknaam is linktekst (`https://www.mrhostly.nl/`, nieuw tabblad,
+`rel="noopener"`), geen zoekwoorden. Tekst in `navigatie.json` onder `maker`; bij een andere taal
+alleen "Website door" vertalen. Zelfde stijl als de copyrightregel, geen logo of script.
 
 ---
 
