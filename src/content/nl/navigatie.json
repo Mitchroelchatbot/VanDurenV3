@@ -162,6 +162,12 @@
       "label": "Voorwaarden"
     }
   ],
+  "maker": {
+    "tekst": "Website door",
+    "naam": "Mr Hostly",
+    "url": "https://www.mrhostly.nl/"
+  },
+  "_maker": "Makersvermelding op de onderste footerregel (Mitch, 9 december 2026). Alleen 'tekst' vertalen; 'naam' blijft altijd 'Mr Hostly' en is de enige linktekst — geen zoekwoorden.",
   "_voetLinks": "O31 (15 september 2026) is op 24 september vervallen: /sponsoren staat weer in het hoofdmenu (Over ons). De tekstlink in de footer blijft staan; kost niets.",
   "_hoofdmenu": "Akkoord Bennet, 24 september 2026: vier uitklapmenu's in plaats van acht losse items. 'Over ons' blijft het laatste item (§7). Het wordmerk linkt naar de homepage; een los item 'Home' is daarmee vervallen. Zonder JavaScript is elke kop een gewone link naar de eerste onderliggende pagina (pad) en staan de items uitgeklapt. O31 vervalt: /sponsoren staat weer in de navigatie, onder Over ons; de tekstlink in de footer blijft."
 }

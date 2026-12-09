@@ -59,7 +59,11 @@ const jaar = new Date().getFullYear();
     </div>
   </div>
 
-  <div class="omhulsel voet__onder"><p>© {jaar} {bedrijf.naam}</p></div>
+  <div class="omhulsel voet__onder">
+    <p class="credit-regel"><span class="credit-rij"><span>© {jaar} {bedrijf.naam}</span>{nav.maker && (
+      <span class="credit">{nav.maker.tekst} <a href={nav.maker.url} target="_blank" rel="noopener">{nav.maker.naam}</a></span>
+    )}</span></p>
+  </div>
 </footer>
 
 <style>
@@ -80,4 +84,11 @@ const jaar = new Date().getFullYear();
   .voet__sociaal { display: flex; gap: 1rem; flex-wrap: wrap; }
   .voet__onder { margin-top: 2.5rem; padding-block: 1.25rem; border-top: 1px solid rgb(255 255 255 / 0.2); }
   .voet__onder p { font-size: 0.85rem; opacity: 0.8; margin: 0; }
+  /* Makersvermelding: zelfde regel als ©, gescheiden door een punt. Past hij niet,
+     dan breekt hij als geheel naar een eigen regel; de punt aan het begin van die
+     regel valt dan buiten beeld (negatieve marge + overflow). */
+  .credit-regel { overflow: hidden; }
+  .credit-rij { display: flex; flex-wrap: wrap; margin-left: -1.5em; }
+  .credit-rij > span::before { content: "·" / ""; display: inline-block; width: 1.5em; text-align: center; }
+  .credit { white-space: nowrap; }
 </style>
